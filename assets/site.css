@@ -222,6 +222,28 @@ h3 {
   font-weight: 700;
 }
 
+.checkout-cta {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 10px 16px;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--paper);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.checkout-cta:hover {
+  background: var(--accent-dark);
+  color: var(--paper);
+}
+
+.checkout-cta:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
 .hero-widget {
   align-self: start;
   min-height: 200px;
