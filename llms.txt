@@ -1,0 +1,24 @@
+# Trade Quote Widget - Seed Tools public preview
+
+> Trade Quote Widget is a $39 one-time embeddable instant estimate range widget for local-trade websites, sold by Seed Tools with a live client-side configurator, 65 offline tests, and instant ZIP delivery via Polar File Download.
+
+Canonical preview: https://drrtw2000-coder.github.io/local-trade-quote-preview/
+Storefront: https://drrtw2000-coder.github.io/nonpagebench-store/
+Support (public issue tracker): https://github.com/drrtw2000-coder/nonpagebench-store/issues
+
+## What's included (USD, one-time)
+- Price: $39 USD one-time via the live Polar checkout link on the preview page.
+- Embeddable instant estimate range widget: one JavaScript file and one JSON config, demo page, build tool, docs and LICENSE in a 13-file ZIP of 50,623 bytes.
+- 65 offline tests (the buyer ZIP carries the 30-test suite) and a live client-side configurator that re-mounts the same widget in the browser with no network requests, cookies or storage.
+- Trade Quote Widget Single-Business Commercial License v1.0.
+
+## Delivery and free proof
+- Instant delivery: after checkout, the 50,623-byte ZIP is available as a Polar File Download benefit on the order confirmation / customer portal.
+- Live configurator (free proof): https://drrtw2000-coder.github.io/local-trade-quote-preview/#configure
+- Full fictional-business demo: https://drrtw2000-coder.github.io/local-trade-quote-preview/demo/
+- Honest limits: estimates are non-binding planning ranges only; the widget is not a booking, payment or CRM system and includes no backend. Buyer supplies prices and configuration.
+
+## Support, refunds and claims
+- Support: reply to your Polar receipt or open an issue at the storefront issue tracker with your order ID.
+- Refund policy has not been published yet (owner decision).
+- No customers, reviews, ratings, income claims or buyer counts exist or are shown.
