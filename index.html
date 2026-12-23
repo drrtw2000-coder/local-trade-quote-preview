@@ -15,6 +15,7 @@
       <a class="brand" href="#top">Trade Quote <span>Widget</span></a>
       <nav aria-label="Primary">
         <a href="#live-demo">Live demo</a>
+        <a href="#configure">Configure live</a>
         <a href="#included">What's included</a>
         <a href="#limits">Limits</a>
         <a href="demo/index.html">Full demo page</a>
@@ -97,6 +98,36 @@
       </ul>
     </section>
 
+    <section id="configure" class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">Free proof before you buy</p>
+        <h2>Configure it live on your own rates</h2>
+        <p>Change your business name and a service's base range below. Apply them and the widget at the top recalculates in this browser using the same <code>assets/quote.js</code> shipped in the $39 ZIP. Nothing is sent anywhere or stored; every figure is still an estimate range, not a binding quote.</p>
+      </div>
+      <form id="tq-config-form" class="config-grid" novalidate>
+        <label for="tq-cfg-business">Business name
+          <input id="tq-cfg-business" name="business" type="text" maxlength="60" autocomplete="off">
+        </label>
+        <label for="tq-cfg-service">First service name
+          <input id="tq-cfg-service" name="service" type="text" maxlength="60" autocomplete="off">
+        </label>
+        <label for="tq-cfg-min">Base min (whole currency units)
+          <input id="tq-cfg-min" name="min" type="number" min="0" step="1" inputmode="numeric">
+        </label>
+        <label for="tq-cfg-max">Base max (whole currency units)
+          <input id="tq-cfg-max" name="max" type="number" min="0" step="1" inputmode="numeric">
+        </label>
+        <div class="config-actions">
+          <button type="submit" class="config-primary">Apply to live widget</button>
+          <button type="button" id="tq-cfg-reset" class="config-secondary">Reset to demo</button>
+          <button type="button" id="tq-cfg-copy" class="config-secondary">Copy JSON config</button>
+        </div>
+        <p id="tq-cfg-status" class="fine" role="status" aria-live="polite"></p>
+        <pre id="tq-cfg-output" class="config-output" hidden></pre>
+        <p class="fine">This configurator runs entirely in your browser with no cookies, storage, analytics or network requests. It edits only the demo config in memory; to change services, urgency multipliers or add-ons beyond this short demo, use a full JSON config (documented in the ZIP's README). Want a fully branded or custom build? Open an issue at the <a href="https://github.com/drrtw2000-coder/nonpagebench-store/issues" target="_blank" rel="noopener noreferrer">storefront issue tracker</a> before paying, or buy the <a href="https://buy.polar.sh/polar_cl_bvDBFItAsoPKsMYykOxscR4GJMS7lFFsCKxIu1TymbK" target="_blank" rel="noopener noreferrer">$39 ZIP on Polar</a>.</p>
+      </form>
+    </section>
+
     <section id="embed" class="embed-note wrap">
       <h2>Embed it with one script tag</h2>
       <p>Copy <code>quote.js</code> and your config JSON to your site, then add a container and a script tag. The widget mounts into the container and reads config from a global, an inline JSON attribute or a URL you host.</p>
@@ -116,5 +147,6 @@
 
   <script src="assets/config.js"></script>
   <script src="assets/quote.js" data-target="#instant-quote"></script>
+  <script src="assets/configurator.js"></script>
 </body>
 </html>

@@ -416,6 +416,98 @@ h3 {
   }
 }
 
+/* ---------- live configurator ---------- */
+
+.config-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.config-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.config-grid input {
+  font: inherit;
+  font-weight: 400;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.config-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.config-primary,
+.config-secondary {
+  font: inherit;
+  cursor: pointer;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+}
+
+.config-primary {
+  background: var(--accent);
+  color: var(--paper);
+  font-weight: 600;
+}
+
+.config-primary:hover {
+  background: var(--accent-dark);
+}
+
+.config-secondary {
+  background: transparent;
+  color: var(--accent);
+}
+
+.config-secondary:hover {
+  background: var(--paper-deep);
+}
+
+.config-primary:focus-visible,
+.config-secondary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.config-grid .fine {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.config-output {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper-deep);
+  font-size: 12.5px;
+  line-height: 1.45;
+  overflow: auto;
+  max-height: 260px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

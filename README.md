@@ -10,6 +10,6 @@ Static GitHub Pages site for the Trade Quote Widget: landing page, live demo, an
 
 Price: $39 USD one-time via live Polar checkout: https://buy.polar.sh/polar_cl_bvDBFItAsoPKsMYykOxscR4GJMS7lFFsCKxIu1TymbK . Delivery is manual after purchase: reply to the Polar receipt or open an issue at https://github.com/drrtw2000-coder/nonpagebench-store/issues with the order ID and the owner emails the ZIP. Support contact and refund policy wording is owner-only and reflected on the Polar checkout page; do not claim instant download. License: Trade Quote Widget Single-Business Commercial License v1.0, Copyright (c) 2026 drrtw2000-coder.
 
-`index.html` carries the visible $39 checkout link/button and manual-delivery note; `assets/site.css` adds minimal `.checkout-cta` button styling (all other assets untouched).
+`index.html` carries the visible $39 checkout link/button, manual-delivery note and a client-side **live configurator** (`assets/configurator.js` + `#configure` section): visitors can change business name + first service base range and re-mount the same `assets/quote.js` in place; JSON config can be copied locally, with no network/cookies/storage. `assets/site.css` adds minimal `.checkout-cta` and configurator styling.
 
 The demo business, prices, phone number and `.example` email are fictional. Estimates are non-binding ranges, not quotes. The widget is not a booking, payment or CRM system and includes no backend. See `index.html` for the full list of limits.
