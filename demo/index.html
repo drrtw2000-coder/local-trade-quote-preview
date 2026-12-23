@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northside Plumbing &amp; Heating — instant estimate demo</title>
+  <meta name="description" content="Demo page for the Trade Quote Widget: an embeddable instant estimate range calculator for plumbers, electricians, cleaners and movers.">
+  <link rel="stylesheet" href="../assets/demo.css">
+</head>
+<body>
+  <a class="skip-link" href="#instant-quote">Skip to the estimate widget</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Northside <span>Plumbing &amp; Heating</span></a>
+      <nav aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#how">How estimates work</a>
+        <span class="nav-call">Call (555) 014-0199</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Local plumbers &middot; demo business</p>
+        <h1>Slow drain? Know the ballpark before you call.</h1>
+        <p class="lead">Answer a few questions and see an honest estimate range for common plumbing jobs. Standard, urgent and emergency timing is factored in up front, so there are no surprises.</p>
+        <ul class="ticks">
+          <li>Ranges are clearly labelled estimates, never binding quotes.</li>
+          <li>Send the summary to our inbox or copy it into a message.</li>
+          <li>No account, no tracking cookies, no pushy callbacks.</li>
+        </ul>
+        <p class="demo-flag">Demo site for a fictional business. The widget below is the product. Nothing leaves this page unless you click &ldquo;Email this request&rdquo; (opens your mail app) or &ldquo;Send request&rdquo; when an endpoint is configured.</p>
+      </div>
+
+      <div class="hero-widget" id="instant-quote"></div>
+    </section>
+
+    <section id="services" class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">What we quote</p>
+        <h2>Common jobs, clear starting ranges</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Drain unblocking</h3>
+          <p>Blocked sink, bath, shower or toilet drain cleared.</p>
+          <span class="from">Est. $120&ndash;$220 per job</span>
+        </article>
+        <article class="card">
+          <h3>Tap or toilet repair</h3>
+          <p>Dripping taps, running cisterns, leaking valves and seals.</p>
+          <span class="from">Est. $90&ndash;$180 per job</span>
+        </article>
+        <article class="card">
+          <h3>Water heater service</h3>
+          <p>Annual service, thermostat or element check.</p>
+          <span class="from">Est. $140&ndash;$260 per job</span>
+        </article>
+        <article class="card">
+          <h3>Leak investigation</h3>
+          <p>Tracing hidden leaks, billed per hour.</p>
+          <span class="from">Est. $65&ndash;$110 per hour</span>
+        </article>
+        <article class="card">
+          <h3>New fixture installation</h3>
+          <p>Replace or fit a tap, toilet, basin or shower mixer.</p>
+          <span class="from">Est. $150&ndash;$320 per job</span>
+        </article>
+      </div>
+      <p class="fine">These ranges mirror the demo configuration and are for illustration only. Timing multipliers and optional extras are applied inside the widget.</p>
+    </section>
+
+    <section id="how" class="how wrap">
+      <div>
+        <span class="num">01</span>
+        <h3>Pick the job</h3>
+        <p>Choose the closest service and how many jobs or hours you think are needed.</p>
+      </div>
+      <div>
+        <span class="num">02</span>
+        <h3>Add timing and extras</h3>
+        <p>Standard, within 48 hours or emergency timing adjusts the range. Optional extras are shown separately.</p>
+      </div>
+      <div>
+        <span class="num">03</span>
+        <h3>Send the summary</h3>
+        <p>Enter your details and email the prefilled summary, send it to the business endpoint if one is set up, or copy it.</p>
+      </div>
+    </section>
+
+    <section class="embed-note wrap">
+      <h2>Add it to any trade site</h2>
+      <p>One script tag and one JSON config file. The widget has no dependencies, sets no cookies and makes no third-party requests. Drop it into a hand-built site, WordPress, Squarespace or any host that allows a script tag.</p>
+      <pre><code>&lt;div id="quote"&gt;&lt;/div&gt;
+&lt;script src="/assets/quote.js" data-target="#quote" data-config="/assets/quote-config.json"&gt;&lt;/script&gt;</code></pre>
+      <p class="fine">This demo loads its config from <code>../assets/config.js</code>, the same object that is in <code>../assets/quote-config.json</code>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Demo notice:</strong> Northside Plumbing &amp; Heating is a fictional business created to demonstrate the Trade Quote Widget. The email address uses the reserved <code>.example</code> domain. No customer data is transmitted or stored by this page.</p>
+      <p>Widget estimates are for planning only and are not binding quotes.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/config.js"></script>
+  <script src="../assets/quote.js" data-target="#instant-quote"></script>
+</body>
+</html>

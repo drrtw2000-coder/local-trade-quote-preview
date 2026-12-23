@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trade Quote Widget — instant estimate calculator for local trades</title>
+  <meta name="description" content="Trade Quote Widget: an embeddable instant estimate range calculator for plumbers, electricians, cleaners and movers. One JavaScript file, one JSON config, $39 one-time commercial license.">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#live-demo">Skip to the live demo</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Trade Quote <span>Widget</span></a>
+      <nav aria-label="Primary">
+        <a href="#live-demo">Live demo</a>
+        <a href="#included">What's included</a>
+        <a href="#limits">Limits</a>
+        <a href="demo/index.html">Full demo page</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Embeddable estimate widget &middot; local trades</p>
+        <h1>Give website visitors a realistic ballpark before they call.</h1>
+        <p class="lead">A visitor picks a service, enters a quantity, chooses how soon they need the work and ticks optional extras. An honest min&ndash;max <strong>estimate range</strong> updates live, with a clear &ldquo;estimate, not a binding quote&rdquo; disclaimer always visible. Then they can email a prefilled summary, copy it, or send it to an optional endpoint you control.</p>
+        <ul class="ticks">
+          <li>One JavaScript file and one JSON config &mdash; no frameworks, no build step to use.</li>
+          <li>No third-party requests, cookies, storage, analytics or CDN assets.</li>
+          <li>Works on static HTML sites, WordPress custom HTML blocks, Squarespace code blocks and similar hosts.</li>
+          <li>Try the working widget on this page &mdash; it is the real product with a fictional demo business.</li>
+        </ul>
+        <p class="price-row"><span class="price">$39</span> <span class="price-note">USD, one-time purchase &middot; Single-Business Commercial License v1.0</span></p>
+        <p class="checkout-note"><strong>Checkout link pending owner setup.</strong> Purchasing is not available on this page yet. Support contact and refund policy are also pending owner setup.</p>
+        <p><a class="text-link" href="demo/index.html">Open the full fictional-business demo page &rarr;</a></p>
+      </div>
+
+      <div class="hero-widget" id="live-demo">
+        <div id="instant-quote"></div>
+      </div>
+    </section>
+
+    <section id="included" class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">What's included</p>
+        <h2>Source files, demo, tests and docs</h2>
+      </div>
+      <ul class="plain-list">
+        <li><strong><code>widget/quote.js</code></strong> &mdash; self-contained embeddable widget (vanilla JS with injected, scoped CSS; the calculation logic is embedded at build time).</li>
+        <li><strong><code>lib/calc.js</code></strong> &mdash; pure calculation, validation, currency-formatting and escaping logic, usable in Node or the browser.</li>
+        <li><strong><code>tools/build.js</code></strong> &mdash; zero-dependency tool that re-embeds the logic into the widget and supports <code>--check</code> sync verification.</li>
+        <li><strong><code>demo/</code></strong> &mdash; fictional plumber demo page, stylesheet, JS config and the equivalent JSON config.</li>
+        <li><strong><code>test/</code></strong> &mdash; offline <code>node --test</code> suite for the math, validation, escaping, submit paths, widget behavior and static safety checks.</li>
+        <li><strong><code>README.md</code> and <code>LICENSE</code></strong> &mdash; embed snippets, full config reference, estimate formula, privacy/accessibility notes and the license text.</li>
+      </ul>
+      <p class="fine">Delivered as a downloadable zip of source files. Not included: hosting, a backend or form service, custom development, or any third-party subscription.</p>
+    </section>
+
+    <section id="live-demo-section" class="section wrap">
+      <div class="section-head">
+        <p class="eyebrow">Screenshots</p>
+        <h2>How it looks</h2>
+      </div>
+      <div class="shot-grid">
+        <figure class="shot">
+          <a href="screenshots/01-desktop-home.png"><img src="screenshots/01-desktop-home.png" alt="Desktop home page of the fictional plumbing demo with the estimate widget in the hero." loading="lazy" width="2424" height="1750"></a>
+          <figcaption>Desktop landing demo with the estimate widget.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/02-desktop-filled-quote.png"><img src="screenshots/02-desktop-filled-quote.png" alt="Desktop demo with a filled-in request and generated estimate summary." loading="lazy" width="2464" height="3294"></a>
+          <figcaption>Filled-in request with the plain-text summary.</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/03-mobile-widget.png"><img src="screenshots/03-mobile-widget.png" alt="Mobile-width view of the estimate widget." loading="lazy" width="700" height="3382"></a>
+          <figcaption>Mobile-width view of the widget.</figcaption>
+        </figure>
+      </div>
+      <p class="fine">Screenshots show a fictional business created to demonstrate the widget. Layout and colours depend on the host site and config.</p>
+    </section>
+
+    <section id="limits" class="limits wrap">
+      <p class="eyebrow">Honest limits</p>
+      <h2>What it does not do</h2>
+      <ul class="plain-list">
+        <li><strong>Estimates only.</strong> Every figure is a non-binding range derived from your config, rounded to whole currency units. It is not a quote, contract, booking or guarantee.</li>
+        <li><strong>Not a booking, payment or CRM system.</strong> No calendar or availability checks, no scheduling, invoicing, payments, deposits, customer accounts, dispatch or CRM integration.</li>
+        <li><strong>No backend or hosted service.</strong> Email submit opens the visitor's own mail app with a prefilled message; copy relies on the clipboard permission or a legacy fallback. Nothing is stored by the widget.</li>
+        <li><strong>Optional endpoint is yours to run.</strong> If you configure an endpoint, you host, secure, validate, rate-limit and monitor it. The widget has no built-in spam protection.</li>
+        <li><strong>Accuracy depends on your config.</strong> Keep min/max ranges realistic and include call-out charges, materials, tax or travel in your rates if you want them reflected. Demo prices are illustrative, not market research.</li>
+        <li><strong>English UI.</strong> Currency and number formatting follow the configured locale; interface wording is in English.</li>
+        <li><strong>Modern browsers.</strong> Evergreen browsers are assumed; URL config fetches and endpoint posts require <code>fetch</code>.</li>
+      </ul>
+    </section>
+
+    <section id="embed" class="embed-note wrap">
+      <h2>Embed it with one script tag</h2>
+      <p>Copy <code>quote.js</code> and your config JSON to your site, then add a container and a script tag. The widget mounts into the container and reads config from a global, an inline JSON attribute or a URL you host.</p>
+      <pre><code>&lt;div id="quote"&gt;&lt;/div&gt;
+&lt;script src="/assets/quote.js" data-target="#quote" data-config="/assets/quote-config.json"&gt;&lt;/script&gt;</code></pre>
+      <p class="fine">On this page the demo loads its config from a local JS file so it also works without a config fetch. A copy of the same JSON config is included as <code>assets/quote-config.json</code>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Demo notice:</strong> Northside Plumbing &amp; Heating is a fictional business created to demonstrate the Trade Quote Widget. Its email address uses the reserved <code>.example</code> domain. No customer data is transmitted or stored by this page.</p>
+      <p><strong>License:</strong> Trade Quote Widget Single-Business Commercial License v1.0 &mdash; Copyright (c) 2026 drrtw2000-coder. The purchasing business may use the widget on websites it owns or manages, including client sites it builds or maintains; resale, sublicensing or redistribution of the source files is not permitted. Provided &ldquo;as is&rdquo;, without warranty of any kind.</p>
+      <p>Widget estimates are for planning only and are not binding quotes. Checkout, support contact and refund policy are pending owner setup.</p>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/quote.js" data-target="#instant-quote"></script>
+</body>
+</html>
